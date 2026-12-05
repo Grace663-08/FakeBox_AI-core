@@ -1,0 +1,21 @@
+# Local Python environment and compiled files
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local runtime data, model downloads, and user uploads
+uploads/
+data/
+models/
+*.log
+
+# Secrets and editor settings
+.env
+.env.*
+.vscode/
+.idea/
+
+# Operating-system files
+.DS_Store
+Thumbs.db
+
