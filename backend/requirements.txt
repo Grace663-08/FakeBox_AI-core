@@ -1,0 +1,6 @@
+# Pinned stable pair: newer FastAPI releases currently conflict with the
+# telemetry dependency pulled in by the open-source detector stack on Windows.
+fastapi==0.115.6
+uvicorn[standard]==0.32.1
+python-multipart==0.0.20
+
