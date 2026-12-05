@@ -1,0 +1,4 @@
+# Optional, large local open-source model runtime. Install after requirements.txt.
+# Direct archive URL avoids requiring Git on Windows.
+forensix @ https://github.com/anas-rz/ForensiX/archive/4786b03274c6476f8dd0b8c407c52e441ecb12c6.zip
+
